@@ -501,7 +501,7 @@ export default function Home() {
                 viewport={{ once: true }}
                 transition={{ delay: 0.2, duration: 0.6 }}
               >
-                The True Lion. Doesn't take No for an answer.
+                Breaking down barriers to engineering.
               </motion.p>
             </div>
 
